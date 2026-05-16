@@ -1,0 +1,11 @@
+{
+  "name": "Aurora RP Phone",
+  "description": "Um sistema de smartphone completo e personalizável para roleplay, com apps de mensagens, banco, redes sociais e ferramentas de sistema.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
